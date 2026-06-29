@@ -1,38 +1,96 @@
-## Paul Brothwood
+# Paul Brothwood | Portfolio
 
-![Last Commit](https://img.shields.io/github/last-commit/PaulBrothwood/paul-brothwood-profile)
-![Profile Views](https://komarev.com/ghpvc/?username=PaulBrothwood&color=blue)
-![License](https://img.shields.io/github/license/PaulBrothwood/paul-brothwood-profile)
+![Paul Brothwood](https://github.com/PaulBrothwood/paul-brothwood-photos/raw/main/sustainability-leadership/paul-brothwood-united-nations-sustainability-speech.JPEG)
 
-## About Me
-I’m **Paul Brothwood**, Senior Manager at **National Grid Electricity Distribution** in Worcester.  
+## Welcome
 
-I focus on:
-- Sustainability leadership and ISO systems (ISO 14001, ISO 45001, ISO 9001)  
-- Carbon reduction, ESG, and environmental management  
-- Safety, mentoring, and project delivery in regulated industries  
-- Community engagement and motorcycling (Suzuki Hayabusa Owners Club, Bike4Life, European tours)  
+Welcome to my portfolio.
+
+My name is Paul Brothwood. I am a Chartered Environmentalist (CEnv), Operations Manager and sustainability leader with experience across utilities, infrastructure, finance, public policy and environmental management.
+
+This portfolio brings together the projects, experiences and achievements that have shaped my professional career.
 
 ---
 
-## Featured Work
-- **Sustainable Construction Practices (SMEs):** Templates and guides for embedding sustainability into small and medium businesses  
-- **Leadership Blog List:** Notes, reflections, and curated leadership content for managers and teams  
-- **SLA (Sustainability Leadership Alliance):** Driving carbon awareness and employee engagement across National Grid  
+# Career Highlights
+
+## 🇺🇳 Speaking at the United Nations
+
+Addressing the United Nations on human rights and self-determination was one of the defining moments of my career and strengthened my interest in international affairs, leadership and public policy.
+
+## 🇸🇴 Human Rights and Somaliland
+
+Supporting awareness of Somaliland introduced me to international diplomacy, parliamentary engagement and advocacy, working alongside politicians, campaigners and community leaders.
+
+## 🌍 Chartered Environmentalist
+
+Achieving Chartered Environmentalist (CEnv) status marked an important milestone in my commitment to sustainability, environmental leadership and professional development.
+
+## ⚡ Operations Leadership
+
+Leading operational teams within critical national infrastructure has strengthened my focus on safety, leadership, environmental improvement and operational excellence.
+
+## 🏍️ Honda Adventure Roads 2026
+
+Being selected for Honda Adventure Roads 2026 and riding the Honda XL750 Transalp through the Pyrenees remains one of the most rewarding motorcycle adventures I have undertaken.
+
+## ❤️ Charity and Community
+
+Supporting charitable organisations and community initiatives continues to be an important part of my personal and professional life.
 
 ---
 
-## Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/paul-brothwood)  
-- [Medium](https://medium.com/@paulbrothwood)  
-- [Instagram](https://instagram.com/paulbrothwood)  
-- [Suzuki Owners Club](https://www.suzukiownersclub.co.uk)  
-- [Threads](https://www.threads.net/@paulbrothwood)  
-- [X (Twitter)](https://x.com/PBrothwood)  
+# Featured Repositories
+
+## 🏍️ Honda Adventure Roads 2026
+
+https://github.com/PaulBrothwood/paul-brothwood-honda-adventure-roads-2026
+
+## 🌍 Articles and Publications
+
+https://github.com/PaulBrothwood/paul-brothwood-blogs
+
+## 🌱 Sustainable Construction
+
+https://github.com/PaulBrothwood/paul-brothwood-sustainable-construction
+
+## 👤 Professional Profile
+
+https://github.com/PaulBrothwood/PaulBrothwood-Profile
 
 ---
 
-## Topics & Tags
-`paul-brothwood` `sustainability` `environmental-leadership` `iso-14001` `carbon-accounting` `hseq` `mentoring` `leadership` `national-grid` `suzuki-hayabusa`  
+# Professional Interests
+
+* Sustainability
+* Chartered Environmentalist (CEnv)
+* Operations Management
+* ISO 9001
+* ISO 14001
+* ISO 45001
+* PRINCE2
+* ITIL
+* Leadership
+* Human Rights
+* Public Policy
+* Motorcycle Adventure Travel
 
 ---
+
+# Connect
+
+Blogger
+
+https://paulbrothwood.blogspot.com/
+
+LinkedIn
+
+https://www.linkedin.com/in/paul-brothwood
+
+Medium
+
+https://medium.com/@paulbrothwood
+
+GitHub
+
+https://github.com/PaulBrothwood
